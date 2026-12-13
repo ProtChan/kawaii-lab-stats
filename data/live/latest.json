@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "collectedAt": "2026-12-12T17:24:25.189Z",
+  "date": "2026-12-14",
+  "collectedAt": "2026-12-13T22:40:10.518Z",
   "complete": false,
   "attempted": 212,
   "successful": 210,
@@ -63,14 +63,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "candy-tune",
@@ -105,14 +105,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "candy-tune",
@@ -125,19 +125,19 @@
       "handle": "candy_tune",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@candy_tune",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 346400,
+      "followers": 346628,
       "following": 20,
-      "posts": 3323,
-      "likes": 31912151,
+      "posts": 3325,
+      "likes": 31939306,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@candy_tune",
       "providerPlatform": "tiktok",
       "providerHandle": "candy_tune",
       "providerName": "CANDY TUNE",
       "verified": true,
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7312053452530843649~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=2410af0a&x-expires=1797267600&x-signature=w5DRiG%2BhpgE1bwsEKJMcM2QZaAA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7312053452530843649~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=74fa1036&x-expires=1797372000&x-signature=uQbahPT6gne8sImGUZ4EErEoOqQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -153,17 +153,17 @@
       "handle": "@candy_tune",
       "platformId": null,
       "profileUrl": "https://www.youtube.com/@candy_tune",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/@candy_tune/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
       "providerHandle": "@candy_tune",
       "providerName": "CANDY TUNE",
-      "followers": 646000,
+      "followers": 647000,
       "following": null,
-      "posts": 2343,
+      "posts": 2347,
       "likes": null,
-      "views": 601612658,
+      "views": 602471652,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/nw6bfE2I3bNJkxH7IrrG_hryc5qQxRSsWrntdOL2dBYJGPE5xqFyER-xfQhxx9QtQKOtds51GzE=s900-c-k-c0x00ffffff-no-rj",
@@ -206,14 +206,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-09",
       "imputedFromCapturedAt": "2026-12-09T01:11:44.526Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "rino-fukuyama",
@@ -249,14 +249,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "rino-fukuyama",
@@ -270,19 +270,19 @@
       "handle": "rinomaru_",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@rinomaru_",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 184012,
+      "followers": 184051,
       "following": 105,
       "posts": 1155,
-      "likes": 6579379,
+      "likes": 6581034,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@rinomaru_",
       "providerPlatform": "tiktok",
       "providerHandle": "rinomaru_",
       "providerName": "りのまる",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e7879ceb94f17a5598fac41cc8b8d718~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=dca3ed64&x-expires=1797267600&x-signature=Aq0lSOOQgATI1N6pW7fCcDZV9CY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e7879ceb94f17a5598fac41cc8b8d718~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=1229267b&x-expires=1797372000&x-signature=%2FvmJv0qAZKg68d%2B7uBxfi%2BVK4qs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -321,14 +321,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "mizuki-kirihara",
@@ -364,14 +364,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "mizuki-kirihara",
@@ -385,19 +385,19 @@
       "handle": "kirihara_mizuki",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@kirihara_mizuki",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 316567,
+      "followers": 316562,
       "following": 1,
-      "posts": 1643,
-      "likes": 10205957,
+      "posts": 1644,
+      "likes": 10212127,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@kirihara_mizuki",
       "providerPlatform": "tiktok",
       "providerHandle": "kirihara_mizuki",
       "providerName": "桐原美月",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-giso/b209003d49a29f51f4a8e6523969e42a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=0e552120&x-expires=1797267600&x-signature=1NAkLJm3c2%2FX6PpGtKtBQdGnWJc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-useast2a-avt-0068-giso/b209003d49a29f51f4a8e6523969e42a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=155da049&x-expires=1797372000&x-signature=ZFCm%2F7ztEmkziuldWONM%2BXDkovw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -436,14 +436,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "natsu-minami",
@@ -479,14 +479,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "natsu-minami",
@@ -500,19 +500,19 @@
       "handle": "nattanntan",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@nattanntan",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 104453,
+      "followers": 104473,
       "following": 291,
       "posts": 1001,
-      "likes": 2419821,
+      "likes": 2420958,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@nattanntan",
       "providerPlatform": "tiktok",
       "providerHandle": "nattanntan",
       "providerName": "南なつ☀️🍊",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/135f5498f4a5431f321690f44aab3c15~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=942ca00d&x-expires=1797267600&x-signature=IVTFCFnglvpy4ezLdRrPDEFNsvs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/135f5498f4a5431f321690f44aab3c15~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=8e8ce84b&x-expires=1797372000&x-signature=nr7XI2Cf%2BtBDTRm%2FjfwF3DvnupA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -551,14 +551,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "nanako-ogawa",
@@ -594,14 +594,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "nanako-ogawa",
@@ -615,19 +615,19 @@
       "handle": "__nachisan__",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@__nachisan__",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 190408,
+      "followers": 190463,
       "following": 330,
-      "posts": 1029,
-      "likes": 6690555,
+      "posts": 1030,
+      "likes": 6698118,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@__nachisan__",
       "providerPlatform": "tiktok",
       "providerHandle": "__nachisan__",
       "providerName": "おがわななこ",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/3a4c7b89af1d220323deabdf04649fa3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=7feeeb08&x-expires=1797267600&x-signature=JXjMNzNL90GhHLUIJL3uVn803Bs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/3a4c7b89af1d220323deabdf04649fa3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=47d88718&x-expires=1797372000&x-signature=LI6MpA%2FfvyICwYVrj%2F2%2FaJYbTUo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -666,14 +666,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "kotomi-tachibana",
@@ -709,14 +709,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "kotomi-tachibana",
@@ -752,14 +752,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-09-14",
       "imputedFromCapturedAt": "2026-09-13T17:12:53.079Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "shizuka-miyano",
@@ -795,14 +795,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "shizuka-miyano",
@@ -838,14 +838,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "shizuka-miyano",
@@ -859,19 +859,19 @@
       "handle": "miyano_shicha",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@miyano_shicha",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 84642,
+      "followers": 84706,
       "following": 94,
       "posts": 202,
-      "likes": 1081362,
+      "likes": 1081542,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@miyano_shicha",
       "providerPlatform": "tiktok",
       "providerHandle": "miyano_shicha",
       "providerName": "みやのしずか",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2fa77264b186051bfe37f35b07714033~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=04743a1e&x-expires=1797267600&x-signature=Dv2MMfZ9csK%2F1zU%2FvJb7ACVyV6g%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2fa77264b186051bfe37f35b07714033~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=04896baa&x-expires=1797372000&x-signature=BCLcrTbXaSMFFrvsouTGtXrRGVA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -910,14 +910,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "bibian-murakawa",
@@ -953,14 +953,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "bibian-murakawa",
@@ -974,19 +974,19 @@
       "handle": "murakawabibiann",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@murakawabibiann",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 224874,
+      "followers": 224948,
       "following": 541,
       "posts": 1324,
-      "likes": 8906139,
+      "likes": 8907303,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@murakawabibiann",
       "providerPlatform": "tiktok",
       "providerHandle": "murakawabibiann",
       "providerName": "びびちゃん（むらかわびびあん）CANDY TUNE",
       "verified": false,
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/121053624df682a6b313a12cbd067a57~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=0bb87c92&x-expires=1797267600&x-signature=P%2BX6OkTSc0et7kB6oGdM3aA72mw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/121053624df682a6b313a12cbd067a57~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e10d267a&x-expires=1797372000&x-signature=%2BL8OouuRLt5gB2RaAdg9hRwr4C0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -1003,7 +1003,7 @@
       "handle": "@murakawabibiann",
       "platformId": null,
       "profileUrl": "https://www.youtube.com/@murakawabibiann",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/@murakawabibiann/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
@@ -1013,7 +1013,7 @@
       "following": null,
       "posts": 141,
       "likes": null,
-      "views": 8721179,
+      "views": 8723135,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/0Aqcku9iS-TwAKoYVzlkGr3MH6pGz4QvDZ26b1folpOyt__ie-e7VLDDS5ab5EMSP62Q_wLM9g=s900-c-k-c0x00ffffff-no-rj",
@@ -1055,14 +1055,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "cutie-street",
@@ -1097,14 +1097,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "cutie-street",
@@ -1117,19 +1117,19 @@
       "handle": "cutie_street",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@cutie_street",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 919441,
+      "followers": 919962,
       "following": 9,
-      "posts": 4386,
-      "likes": 175756169,
+      "posts": 4390,
+      "likes": 176000629,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@cutie_street",
       "providerPlatform": "tiktok",
       "providerHandle": "cutie_street",
       "providerName": "CUTIE STREET",
       "verified": true,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/8f1b47afbdefc1b0fae6312f5dd96c6d~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=2c8ce93e&x-expires=1797267600&x-signature=M5Xb9TmcVniqbWFgzMfmPp6Uemg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/8f1b47afbdefc1b0fae6312f5dd96c6d~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=c23f4cad&x-expires=1797372000&x-signature=efohRRIMJ6wBQPij2T%2BsAM2sGk0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -1145,17 +1145,17 @@
       "handle": "@CUTIE_STREET",
       "platformId": null,
       "profileUrl": "https://www.youtube.com/@CUTIE_STREET",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/@CUTIE_STREET/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
       "providerHandle": "@CUTIE_STREET",
       "providerName": "CUTIE STREET",
-      "followers": 969000,
+      "followers": 971000,
       "following": null,
-      "posts": 4291,
+      "posts": 4299,
       "likes": null,
-      "views": 2161027230,
+      "views": 2170330659,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/Y-AfAmIM1E3NWsocfhLl-mzMgwE_LM5agHN6TBex71kplGV3ECXNz0Vi8yJ3EPOBXoVw7Nzy=s900-c-k-c0x00ffffff-no-rj",
@@ -1198,14 +1198,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "risa-furusawa",
@@ -1241,14 +1241,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "risa-furusawa",
@@ -1262,19 +1262,19 @@
       "handle": "fuuuuu_ri",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@fuuuuu_ri",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 922553,
+      "followers": 922485,
       "following": 155,
-      "posts": 1546,
-      "likes": 50221049,
+      "posts": 1547,
+      "likes": 50243951,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@fuuuuu_ri",
       "providerPlatform": "tiktok",
       "providerHandle": "fuuuuu_ri",
       "providerName": "ふーりー",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7fcf913d65424c594fac2d2459c635e9~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=faf25bad&x-expires=1797267600&x-signature=A40RJRBzy9HhG%2FA5UwmYU8%2F6giA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7fcf913d65424c594fac2d2459c635e9~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=8e018344&x-expires=1797372000&x-signature=fjSaSlnprodUbSqn5IaAwLchc2U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -1313,14 +1313,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "aika-sano",
@@ -1356,14 +1356,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "aika-sano",
@@ -1377,19 +1377,19 @@
       "handle": "aika_sano_",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@aika_sano_",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 331686,
-      "following": 191,
+      "followers": 331904,
+      "following": 192,
       "posts": 373,
-      "likes": 9668977,
+      "likes": 9684874,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@aika_sano_",
       "providerPlatform": "tiktok",
       "providerHandle": "aika_sano_",
       "providerName": "佐野愛花(さのあいか)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/5d07e478d9dea9480eecb85bbab6b60b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=edf2bd29&x-expires=1797267600&x-signature=4IN%2BrKlvHe%2F1SfTp23ZLVROaZWg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/5d07e478d9dea9480eecb85bbab6b60b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e363b756&x-expires=1797372000&x-signature=qLluUNOVtmORcYp%2Fi0JTQaPLwMY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -1428,14 +1428,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "kana-itakura",
@@ -1471,14 +1471,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "kana-itakura",
@@ -1492,19 +1492,19 @@
       "handle": "kana.sii.i",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@kana.sii.i",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 654917,
+      "followers": 654928,
       "following": 55,
-      "posts": 1286,
-      "likes": 28776197,
+      "posts": 1287,
+      "likes": 28786629,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@kana.sii.i",
       "providerPlatform": "tiktok",
       "providerHandle": "kana.sii.i",
       "providerName": "kana.sii.i",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9ac142559bbc4e50877a7c197fed82da~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=3458a801&x-expires=1797267600&x-signature=vfxAIVZWLmRvvnQXWgDlteXw7ig%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9ac142559bbc4e50877a7c197fed82da~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=6218c078&x-expires=1797372000&x-signature=DSM9qhU7BF3L2ycRMrj8R%2BoJVvs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -1543,14 +1543,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-09",
       "imputedFromCapturedAt": "2026-12-09T01:11:44.526Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "ayano-masuda",
@@ -1586,14 +1586,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "ayano-masuda",
@@ -1607,19 +1607,19 @@
       "handle": "m_ayano26",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@m_ayano26",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 720194,
+      "followers": 720498,
       "following": 70,
       "posts": 214,
-      "likes": 33582379,
+      "likes": 33600474,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@m_ayano26",
       "providerPlatform": "tiktok",
       "providerHandle": "m_ayano26",
       "providerName": "増田 彩乃",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ff2e6896103576f5bd37a5c1d526271d~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=1f16ca3a&x-expires=1797267600&x-signature=YE%2BQWpKeTvN%2F1d%2FfCQ6Ee8Ok7iU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ff2e6896103576f5bd37a5c1d526271d~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=4fad8030&x-expires=1797372000&x-signature=x%2Fwd1ezDJyN%2BjsDp3G9ehnQh2pk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -1658,14 +1658,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "emiru-kawamoto",
@@ -1701,14 +1701,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "emiru-kawamoto",
@@ -1722,19 +1722,19 @@
       "handle": "_emiru._",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@_emiru._",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 310117,
+      "followers": 310321,
       "following": 72,
-      "posts": 499,
-      "likes": 7610152,
+      "posts": 500,
+      "likes": 7623220,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@_emiru._",
       "providerPlatform": "tiktok",
       "providerHandle": "_emiru._",
       "providerName": "川本 笑瑠",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ed4182ebec1daf3a0f9b2b8a0771e2e1~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=d97cb20b&x-expires=1797267600&x-signature=Gzkda2tGHAXNGsyUglQWGHi5SCU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ed4182ebec1daf3a0f9b2b8a0771e2e1~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=a2bb385c&x-expires=1797372000&x-signature=e9soodTps2EyU5kIDG0vOJBS2h8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -1773,14 +1773,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "miyu-umeda",
@@ -1816,14 +1816,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "miyu-umeda",
@@ -1837,19 +1837,19 @@
       "handle": "miyu_ume",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@miyu_ume",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 291631,
+      "followers": 291665,
       "following": 88,
       "posts": 450,
-      "likes": 9569297,
+      "likes": 9574150,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@miyu_ume",
       "providerPlatform": "tiktok",
       "providerHandle": "miyu_ume",
       "providerName": "梅田みゆ",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9af1388a3619ce174c7cab85c8d44adc~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=39b26d53&x-expires=1797267600&x-signature=9acws54QuOfiFJwBlu1RnFDokpA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9af1388a3619ce174c7cab85c8d44adc~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=787c2e6d&x-expires=1797372000&x-signature=8lvd%2BFT%2F0GkwTlxNHN4C59sQwVY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -1888,14 +1888,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "nagisa-manabe",
@@ -1931,14 +1931,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "nagisa-manabe",
@@ -1952,19 +1952,19 @@
       "handle": "nagisa_manabe",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@nagisa_manabe",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 275496,
+      "followers": 275642,
       "following": 79,
       "posts": 780,
-      "likes": 11225247,
+      "likes": 11234855,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@nagisa_manabe",
       "providerPlatform": "tiktok",
       "providerHandle": "nagisa_manabe",
       "providerName": "真鍋凪咲 （CUTIE STREET）",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ba3c97c19ad43ae78c35c7327998ec4d~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=88380ea7&x-expires=1797267600&x-signature=ro5oHatt2k60uHxiC8kv1q%2F1TrQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ba3c97c19ad43ae78c35c7327998ec4d~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=829db01a&x-expires=1797372000&x-signature=r6ZkuYrpuBkPrF%2FNmvMi0MgQSwY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -2003,14 +2003,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-09",
       "imputedFromCapturedAt": "2026-12-09T01:11:44.526Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "haruka-sakuraba",
@@ -2046,14 +2046,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "haruka-sakuraba",
@@ -2067,19 +2067,19 @@
       "handle": "sakuraba_haruka",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@sakuraba_haruka",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 361767,
+      "followers": 361796,
       "following": 74,
       "posts": 21,
-      "likes": 3039934,
+      "likes": 3040766,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@sakuraba_haruka",
       "providerPlatform": "tiktok",
       "providerHandle": "sakuraba_haruka",
       "providerName": "桜庭遥花",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/69dfc15f091c60c8aaab65f25c23aa28~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=067ec0ee&x-expires=1797267600&x-signature=p0yrOuV6Tone%2FmRJy35atgAThGw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/69dfc15f091c60c8aaab65f25c23aa28~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ffda3c8c&x-expires=1797372000&x-signature=NsrB5pzDB3LbFlFnrYq%2BJklQAkc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -2117,14 +2117,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "fruits-zipper",
@@ -2159,14 +2159,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "fruits-zipper",
@@ -2179,19 +2179,19 @@
       "handle": "fruits_zipper",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@fruits_zipper",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 832226,
+      "followers": 832609,
       "following": 16,
-      "posts": 4072,
-      "likes": 104989862,
+      "posts": 4074,
+      "likes": 105044315,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@fruits_zipper",
       "providerPlatform": "tiktok",
       "providerHandle": "fruits_zipper",
       "providerName": "FRUITS ZIPPER",
       "verified": true,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7333824584359084050~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=aeb3fe92&x-expires=1797267600&x-signature=HnbJ3Mc%2FLL4MxrYIc1h%2BR%2FD434M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7333824584359084050~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=a33cb64f&x-expires=1797372000&x-signature=2iNYLhvYAd3eacULfumm0BpDQo4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -2207,7 +2207,7 @@
       "handle": "@fruitszipper3040",
       "platformId": null,
       "profileUrl": "https://www.youtube.com/@fruitszipper3040",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/@fruitszipper3040/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
@@ -2215,9 +2215,9 @@
       "providerName": "FRUITS ZIPPER",
       "followers": 1210000,
       "following": null,
-      "posts": 3602,
+      "posts": 3609,
       "likes": null,
-      "views": 1601796885,
+      "views": 1604036610,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/LJqlMN-RImXfwJ80Ls0axZMRlCk6Wx_tfk6tDhz349iry_s206rX9thZOBI3yS0C8vsD3kPZeyk=s900-c-k-c0x00ffffff-no-rj",
@@ -2260,14 +2260,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "amane-tsukiashi",
@@ -2303,14 +2303,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "amane-tsukiashi",
@@ -2324,19 +2324,19 @@
       "handle": "am1026_official",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@am1026_official",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 477434,
+      "followers": 477436,
       "following": 334,
-      "posts": 1137,
-      "likes": 19770996,
+      "posts": 1140,
+      "likes": 19790705,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@am1026_official",
       "providerPlatform": "tiktok",
       "providerHandle": "am1026_official",
       "providerName": "月足天音あまねきFRUITSZIPPER",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/b25a8bfd98dbfe8838db4e8696b8d4f2~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=61945c45&x-expires=1797267600&x-signature=xbXYqkwG7BI1b6Ajv%2Fz79xQ7dWI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/b25a8bfd98dbfe8838db4e8696b8d4f2~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5be33c76&x-expires=1797372000&x-signature=tLMInvOiW2Cw9jiQMRMwsww2BC8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -2353,7 +2353,7 @@
       "handle": "UCYH_GZdDHYrrh_8iQOi4P0g",
       "platformId": "UCYH_GZdDHYrrh_8iQOi4P0g",
       "profileUrl": "https://www.youtube.com/channel/UCYH_GZdDHYrrh_8iQOi4P0g",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/channel/UCYH_GZdDHYrrh_8iQOi4P0g/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
@@ -2363,7 +2363,7 @@
       "following": null,
       "posts": 9,
       "likes": null,
-      "views": 471181,
+      "views": 471303,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/J-2YejovPc5vpYn6UxOvlgSiBe_fOh-0zLqi_TFntZDVHMsLY1dEJLsqMz_Y6DnYNpDWCS6RUg=s900-c-k-c0x00ffffff-no-rj",
@@ -2406,14 +2406,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "suzuka-chinzei",
@@ -2449,14 +2449,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "suzuka-chinzei",
@@ -2470,19 +2470,19 @@
       "handle": "oooooossssss24",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@oooooossssss24",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 425878,
+      "followers": 425980,
       "following": 48,
       "posts": 593,
-      "likes": 6917393,
+      "likes": 6919500,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@oooooossssss24",
       "providerPlatform": "tiktok",
       "providerHandle": "oooooossssss24",
       "providerName": "おすず",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/654c7dabcd1faf8ea53dd64263ca0040~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=87037337&x-expires=1797267600&x-signature=CZCvMYo%2FPTOstx0n1cx5%2BihyZ3k%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/654c7dabcd1faf8ea53dd64263ca0040~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=00a06339&x-expires=1797372000&x-signature=WNH9uTRFcHfPE%2BV%2FUDyWrRzbl%2Bg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -2499,7 +2499,7 @@
       "handle": "@おすずのあいまいにぃ",
       "platformId": "UC0XgLUbhD1Wdj_hgknrDo7A",
       "profileUrl": "https://www.youtube.com/channel/UC0XgLUbhD1Wdj_hgknrDo7A",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/channel/UC0XgLUbhD1Wdj_hgknrDo7A/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
@@ -2509,7 +2509,7 @@
       "following": null,
       "posts": 51,
       "likes": null,
-      "views": 3044263,
+      "views": 3044839,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/ytc/AIdro_lpg2I-IlxDJvUT9KZ5WJWQiU52Cj65uW3cVoTooLcgtw=s900-c-k-c0x00ffffff-no-rj",
@@ -2552,14 +2552,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "yui-sakurai",
@@ -2595,14 +2595,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "yui-sakurai",
@@ -2616,19 +2616,19 @@
       "handle": "sakuraiyui2",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@sakuraiyui2",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 724175,
+      "followers": 724674,
       "following": 148,
-      "posts": 393,
-      "likes": 15776401,
+      "posts": 394,
+      "likes": 15790202,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@sakuraiyui2",
       "providerPlatform": "tiktok",
       "providerHandle": "sakuraiyui2",
       "providerName": "櫻井優衣",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/b876a8d2890a777b4de9caaba0d98b94~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=f0755fef&x-expires=1797267600&x-signature=5J8PPXLLGU4CM9BUoTGb%2F0StpDs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/b876a8d2890a777b4de9caaba0d98b94~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e826812e&x-expires=1797372000&x-signature=3L5MVM0MHYygOOH2VOuCASW6ciE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -2667,14 +2667,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "luna-nakagawa",
@@ -2710,14 +2710,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "luna-nakagawa",
@@ -2731,19 +2731,19 @@
       "handle": "luna_luna073",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@luna_luna073",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 334325,
+      "followers": 334234,
       "following": 168,
       "posts": 819,
-      "likes": 7583684,
+      "likes": 7583875,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@luna_luna073",
       "providerPlatform": "tiktok",
       "providerHandle": "luna_luna073",
       "providerName": "るなぴ",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/143b709bc329235c7a9d3f44af36d4e7~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=b29ac4dd&x-expires=1797267600&x-signature=ShzzxKXABoq%2BbOmNM7vdb19AWAY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/143b709bc329235c7a9d3f44af36d4e7~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=4af325f0&x-expires=1797372000&x-signature=Ki3nOia69yMB1%2BUgZRBX6wjSEW4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -2782,14 +2782,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "mana-manaka",
@@ -2825,14 +2825,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "mana-manaka",
@@ -2846,19 +2846,19 @@
       "handle": "manafy_fz0422",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@manafy_fz0422",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 239715,
+      "followers": 239692,
       "following": 12,
       "posts": 768,
-      "likes": 9055990,
+      "likes": 9058194,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@manafy_fz0422",
       "providerPlatform": "tiktok",
       "providerHandle": "manafy_fz0422",
       "providerName": "真中まなふぃーちゃん",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/475309a462c4127e5fb34f29cc843521~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=c1f7c2aa&x-expires=1797267600&x-signature=S2w9ELQyL9v5hWCjCCkPXijP9Gs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/475309a462c4127e5fb34f29cc843521~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=9054c988&x-expires=1797372000&x-signature=p9%2FFYdqGkkBxNJwnJ%2Feymfxgv1E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -2897,14 +2897,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "karen-matsumoto",
@@ -2940,14 +2940,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "karen-matsumoto",
@@ -2961,19 +2961,19 @@
       "handle": "__matsumotokaren",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@__matsumotokaren",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 623501,
+      "followers": 623418,
       "following": 29,
-      "posts": 368,
-      "likes": 20497002,
+      "posts": 369,
+      "likes": 20499628,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@__matsumotokaren",
       "providerPlatform": "tiktok",
       "providerHandle": "__matsumotokaren",
       "providerName": "松本かれん（ FRUITS ZIPPER ）",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2f1ac384a0efd09e6b123d25d7b36df0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=acc798f6&x-expires=1797267600&x-signature=vmlKHIl5knGKxVsfxxYdExJ7o8o%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/2f1ac384a0efd09e6b123d25d7b36df0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=8390c1ff&x-expires=1797372000&x-signature=JTE%2BJ%2FokTEQYQ4Y6jBgByWGfg94%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -3012,14 +3012,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "noel-hayase",
@@ -3055,14 +3055,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "noel-hayase",
@@ -3076,19 +3076,19 @@
       "handle": "hysnl1229",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@hysnl1229",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 280024,
+      "followers": 280299,
       "following": 255,
       "posts": 695,
-      "likes": 13427339,
+      "likes": 13430298,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@hysnl1229",
       "providerPlatform": "tiktok",
       "providerHandle": "hysnl1229",
       "providerName": "Noel Hayase (FRUITS ZIPPER)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d3636e3906772f9a3f558c51abb39680~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=0074f4fd&x-expires=1797267600&x-signature=jwwOv%2BX2daOkK%2Bt4QxvsgbFMf8U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/d3636e3906772f9a3f558c51abb39680~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=7c55e0f2&x-expires=1797372000&x-signature=6XMwrLjemzjS4NqlRlyEmtcCc4U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -3105,17 +3105,17 @@
       "handle": "UCRMZBDvn6YRX12YQb7NR59A",
       "platformId": "UCRMZBDvn6YRX12YQb7NR59A",
       "profileUrl": "https://www.youtube.com/channel/UCRMZBDvn6YRX12YQb7NR59A",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/channel/UCRMZBDvn6YRX12YQb7NR59A/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
       "providerHandle": "UCRMZBDvn6YRX12YQb7NR59A",
       "providerName": "noel hayase (FRUITS ZIPPER)",
-      "followers": 28000,
+      "followers": 28100,
       "following": null,
       "posts": 5,
       "likes": null,
-      "views": 491076,
+      "views": 491789,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/HCi4kZqQ8jZVbZRUhkc0bWhB8ga7rle1bdVKy9ZzpJQpA7IqjV2yLMafIpPzSIW9rit5a5_r=s900-c-k-c0x00ffffff-no-rj",
@@ -3157,14 +3157,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "kawaii-lab-mates",
@@ -3177,19 +3177,19 @@
       "handle": "kawaiilab.mates",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@kawaiilab.mates",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 52307,
+      "followers": 52411,
       "following": 45,
-      "posts": 760,
-      "likes": 1365180,
+      "posts": 762,
+      "likes": 1369519,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@kawaiilab.mates",
       "providerPlatform": "tiktok",
       "providerHandle": "kawaiilab.mates",
       "providerName": "KAWAII LAB. MATES",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/085c590fb39de207376b7212cc0e6dc3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ab2034af&x-expires=1797267600&x-signature=F61hJY2lYiC%2BQWzqmel8OoEPMHc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/085c590fb39de207376b7212cc0e6dc3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=42a00c73&x-expires=1797372000&x-signature=jRDAOj%2FmPraRDDRZIkijV9jPaow%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -3228,14 +3228,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "momo-aoshima",
@@ -3271,14 +3271,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "momo-aoshima",
@@ -3292,19 +3292,19 @@
       "handle": "momo_klm0306",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@momo_klm0306",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 5793,
+      "followers": 5810,
       "following": 66,
-      "posts": 239,
-      "likes": 94554,
+      "posts": 240,
+      "likes": 95076,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@momo_klm0306",
       "providerPlatform": "tiktok",
       "providerHandle": "momo_klm0306",
       "providerName": "青島もも（KAWAII LAB. MATES）",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9562e1391f94018f37b42dce3e442580~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=60a574b2&x-expires=1797267600&x-signature=HhgAsahIUpYErG6i2OEbwApcFf0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9562e1391f94018f37b42dce3e442580~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=20a50e2e&x-expires=1797372000&x-signature=LzzUCC8GKs02mZf7tJN8QFgJRQ4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -3343,14 +3343,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "erena-itami",
@@ -3386,14 +3386,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "erena-itami",
@@ -3407,19 +3407,19 @@
       "handle": "itami__erena",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@itami__erena",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 7492,
-      "following": 23,
-      "posts": 196,
-      "likes": 92033,
+      "followers": 7513,
+      "following": 24,
+      "posts": 197,
+      "likes": 92304,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@itami__erena",
       "providerPlatform": "tiktok",
       "providerHandle": "itami__erena",
       "providerName": "伊丹 恵玲奈",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c9c4d9a89823eea5a9119ab5af43701a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ec6601bc&x-expires=1797267600&x-signature=5CA%2B4OxpsKYu9H0i1KHlZIVBaR8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c9c4d9a89823eea5a9119ab5af43701a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=6114733d&x-expires=1797372000&x-signature=GA7Kj1%2Fyl46MxzEFuRyVEXwa664%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -3458,14 +3458,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "konomi-kato",
@@ -3501,14 +3501,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "konomi-kato",
@@ -3522,19 +3522,19 @@
       "handle": "konomi_klm1017",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@konomi_klm1017",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 10258,
+      "followers": 10280,
       "following": 122,
-      "posts": 602,
-      "likes": 372434,
+      "posts": 604,
+      "likes": 373041,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@konomi_klm1017",
       "providerPlatform": "tiktok",
       "providerHandle": "konomi_klm1017",
       "providerName": "加藤好実（KAWAII LAB. MATES）",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/86167ef7e1104ddb8074b48b85dd48e9~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=f37ba655&x-expires=1797267600&x-signature=UFsLxd7meQ6AfZVSa8Kc4iW8l8E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/86167ef7e1104ddb8074b48b85dd48e9~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=15fdf398&x-expires=1797372000&x-signature=BuVuEvSFh%2F1TDdFmot9SPAMyfiE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -3573,14 +3573,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-09",
       "imputedFromCapturedAt": "2026-12-09T01:11:44.526Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "shui-sato",
@@ -3616,14 +3616,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "shui-sato",
@@ -3637,19 +3637,19 @@
       "handle": "shui_klm0418",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@shui_klm0418",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 3180,
+      "followers": 3199,
       "following": 87,
-      "posts": 136,
-      "likes": 61287,
+      "posts": 137,
+      "likes": 61735,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@shui_klm0418",
       "providerPlatform": "tiktok",
       "providerHandle": "shui_klm0418",
       "providerName": "佐藤朱緋(KAWAII LAB. MATES)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/3a5280d9ec63f26d4b37c107a5d697a7~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=c624b972&x-expires=1797267600&x-signature=NwfhhQOdBTvWryKwj2EwIl6mFF4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/3a5280d9ec63f26d4b37c107a5d697a7~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=11f34f0d&x-expires=1797372000&x-signature=WgE3TzQcXAsRgm3cpGoIA1Nq1XU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -3688,14 +3688,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "yuika-shimasaki",
@@ -3709,7 +3709,7 @@
       "handle": "_yuikachamu_",
       "platformId": null,
       "profileUrl": "https://www.instagram.com/_yuikachamu_/",
-      "capturedAt": "2026-12-13T07:01:27.010Z",
+      "capturedAt": "2026-12-13T22:45:17.214Z",
       "sourceType": "PULSE_PUBLIC_PROFILE",
       "followers": null,
       "following": null,
@@ -3731,7 +3731,7 @@
       "handle": "_yuikachamu_",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@_yuikachamu_",
-      "capturedAt": "2026-12-13T07:01:27.010Z",
+      "capturedAt": "2026-12-13T22:45:17.214Z",
       "sourceType": "PULSE_PUBLIC_PROFILE",
       "followers": null,
       "following": null,
@@ -3775,14 +3775,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "saki-sogawa",
@@ -3818,14 +3818,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "saki-sogawa",
@@ -3839,19 +3839,19 @@
       "handle": "saki_klm0819",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@saki_klm0819",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 4293,
+      "followers": 4330,
       "following": 64,
-      "posts": 53,
-      "likes": 53042,
+      "posts": 54,
+      "likes": 53959,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@saki_klm0819",
       "providerPlatform": "tiktok",
       "providerHandle": "saki_klm0819",
       "providerName": "曽川咲葵",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/8661f2d5c243c6535dd693cba3239eba~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5862deb6&x-expires=1797267600&x-signature=X2jCJAtHci7Mii14TJDKDXQY%2B1M%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/8661f2d5c243c6535dd693cba3239eba~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=7604ebb1&x-expires=1797372000&x-signature=q1brYseZHW%2B0tKSFqr32YzQbtnQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -3890,14 +3890,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "kaho-takayama",
@@ -3933,14 +3933,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "kaho-takayama",
@@ -3954,19 +3954,19 @@
       "handle": "kaho_klm1218",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@kaho_klm1218",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 3346,
+      "followers": 3362,
       "following": 107,
-      "posts": 137,
-      "likes": 51142,
+      "posts": 138,
+      "likes": 51521,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@kaho_klm1218",
       "providerPlatform": "tiktok",
       "providerHandle": "kaho_klm1218",
       "providerName": "高山かほ（KAWAII LAB. MATES）",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/54a2975684e673aee126d45be2fd2edd~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=15f09151&x-expires=1797267600&x-signature=7H5nALq30T58dP%2FrKsRTdpPsmy8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/54a2975684e673aee126d45be2fd2edd~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=231a2f8d&x-expires=1797372000&x-signature=Z2P8FI%2BIJeaEm9A1iFVq215hxos%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4005,14 +4005,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "lilica-tsuji",
@@ -4048,14 +4048,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "lilica-tsuji",
@@ -4069,19 +4069,19 @@
       "handle": "lilica_klm0517",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@lilica_klm0517",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 13556,
+      "followers": 13565,
       "following": 101,
       "posts": 310,
-      "likes": 330037,
+      "likes": 330097,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@lilica_klm0517",
       "providerPlatform": "tiktok",
       "providerHandle": "lilica_klm0517",
       "providerName": "辻りりか",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ff955937d3f320b853264896158c2e1e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=b6060d1a&x-expires=1797267600&x-signature=JoSUwPhhifSR6onMwx%2FhSB1QE6g%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ff955937d3f320b853264896158c2e1e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=aeb54dcc&x-expires=1797372000&x-signature=Bi2mWNBtj8l3V43rAV9XosHy2Tg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4120,14 +4120,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-09",
       "imputedFromCapturedAt": "2026-12-09T01:11:44.526Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "leona-nakamori",
@@ -4163,14 +4163,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "leona-nakamori",
@@ -4184,19 +4184,19 @@
       "handle": "leona_klm0627",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@leona_klm0627",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 39056,
+      "followers": 39074,
       "following": 75,
-      "posts": 190,
-      "likes": 580414,
+      "posts": 191,
+      "likes": 581277,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@leona_klm0627",
       "providerPlatform": "tiktok",
       "providerHandle": "leona_klm0627",
       "providerName": "中森玲緒奈(KAWAII LAB. MATES)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/cdf7d59df07f40ca3ac5af88dcabd649~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=1fe86e1c&x-expires=1797267600&x-signature=bQj66tDh9FJDhZ7jtgF7U6e2UFA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/cdf7d59df07f40ca3ac5af88dcabd649~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=0705ea44&x-expires=1797372000&x-signature=iekf3Ggo3k4s0RXbMFMXs9j7Ivk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4235,14 +4235,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "keina-hashimoto",
@@ -4278,14 +4278,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "keina-hashimoto",
@@ -4299,19 +4299,19 @@
       "handle": "keina_klm0109",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@keina_klm0109",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 3060,
+      "followers": 3070,
       "following": 101,
       "posts": 41,
-      "likes": 25160,
+      "likes": 25216,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@keina_klm0109",
       "providerPlatform": "tiktok",
       "providerHandle": "keina_klm0109",
       "providerName": "橋本けいな（KAWAII LAB.MATES）",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/a7deb0328cc3e7b40dd94d3c49c6e192~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e52570d2&x-expires=1797267600&x-signature=7gLvf7TpWSgNeoYSvlBRlxr1irg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/a7deb0328cc3e7b40dd94d3c49c6e192~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=9a32177b&x-expires=1797372000&x-signature=T4%2Frm%2Fz4gTL%2FGBGSJgzd3HV%2FqKs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4350,14 +4350,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "coco-yamashita",
@@ -4393,14 +4393,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "coco-yamashita",
@@ -4414,19 +4414,19 @@
       "handle": "coco_klm_0218",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@coco_klm_0218",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 7380,
-      "following": 126,
-      "posts": 211,
-      "likes": 181865,
+      "followers": 7409,
+      "following": 131,
+      "posts": 212,
+      "likes": 182703,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@coco_klm_0218",
       "providerPlatform": "tiktok",
       "providerHandle": "coco_klm_0218",
       "providerName": "山下ここ",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/a155ec32367180b769b31efb91cd703c~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=d2eb4eb2&x-expires=1797267600&x-signature=WtBw%2BrBfXjOAQpPAjqWMcBJodg0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/a155ec32367180b769b31efb91cd703c~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=b6132ac5&x-expires=1797372000&x-signature=1sC2bj8waamCzf6jtTXrwJH%2Fs0A%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4465,14 +4465,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "kanon-yokoyama",
@@ -4508,14 +4508,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "kanon-yokoyama",
@@ -4529,19 +4529,19 @@
       "handle": "kanon_klm1003",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@kanon_klm1003",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 110194,
+      "followers": 110208,
       "following": 50,
       "posts": 128,
-      "likes": 1710554,
+      "likes": 1711022,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@kanon_klm1003",
       "providerPlatform": "tiktok",
       "providerHandle": "kanon_klm1003",
       "providerName": "横山かのん",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/56928a87943b72facca0e56936700548~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=177185dd&x-expires=1797267600&x-signature=u9%2F6Xa9tYd3m4QpEntM9RbvwK5I%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/56928a87943b72facca0e56936700548~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=41decd17&x-expires=1797372000&x-signature=8VqLq0l16i6PUggwDBzKlSp%2BRdg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4579,14 +4579,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "kawaii-lab-south",
@@ -4599,19 +4599,19 @@
       "handle": "kawaiilab_south",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@kawaiilab_south",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 15136,
+      "followers": 15191,
       "following": 19,
-      "posts": 433,
-      "likes": 533870,
+      "posts": 436,
+      "likes": 536923,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@kawaiilab_south",
       "providerPlatform": "tiktok",
       "providerHandle": "kawaiilab_south",
       "providerName": "KAWAII LAB. SOUTH",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4d0d1021b81bce0ab69287cc50e0c3e0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=bf55ace9&x-expires=1797267600&x-signature=whXWWJssJt4MimuS5mbl3KzV5JQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/4d0d1021b81bce0ab69287cc50e0c3e0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5d9d3394&x-expires=1797372000&x-signature=Btn3IyoNk0ywhvvUciAiwNtWNu0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4629,7 +4629,7 @@
       "platformId": null,
       "profileUrl": "https://x.com/koharu_kls0411",
       "capturedAt": "2026-12-13T06:59:40.245Z",
-      "sourceType": "X_FXTWITTER_V2_PROFILE",
+      "sourceType": "IMPUTED_LAST_OBSERVED",
       "followers": 5785,
       "following": 97,
       "posts": 4859,
@@ -4639,11 +4639,25 @@
       "providerPlatform": "x",
       "providerHandle": "koharu_KLS0411",
       "providerName": "有村心晴(KAWAII LAB. SOUTH)",
+      "viewsPrecision": null,
       "verified": false,
       "avatar": "https://pbs.twimg.com/profile_images/2109913815869730816/7eLDATHW_normal.jpg",
+      "parserVersion": null,
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
-      "engagementMetric": null
+      "engagementMetric": null,
+      "imputed": true,
+      "imputationMethod": "LAST_OBSERVED_VALUE",
+      "imputedFromDate": "2026-12-13",
+      "imputedFromCapturedAt": "2026-12-13T06:59:40.245Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
+      "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
+      "acquisitionError": {
+        "error": "batch_failed",
+        "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
+      },
+      "retryBackoffMinutes": 60,
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "koharu-arimura",
@@ -4679,14 +4693,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "koharu-arimura",
@@ -4700,19 +4714,19 @@
       "handle": "koha_ru411",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@koha_ru411",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 7003,
+      "followers": 7016,
       "following": 94,
-      "posts": 462,
-      "likes": 217255,
+      "posts": 463,
+      "likes": 217688,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@koha_ru411",
       "providerPlatform": "tiktok",
       "providerHandle": "koha_ru411",
       "providerName": "有村心晴(KAWAII LAB. SOUTH)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9216d8e473f8fe5c08b46eb1323f67ba~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=7276cb6a&x-expires=1797267600&x-signature=aPr4rT4OYnx1iEvFzzBRwBh9HFE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9216d8e473f8fe5c08b46eb1323f67ba~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e6d881c8&x-expires=1797372000&x-signature=Q26Sm6kC%2F%2F1awv1PkDfsRhUAyVg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4730,7 +4744,7 @@
       "platformId": null,
       "profileUrl": "https://x.com/seri_KLS0616",
       "capturedAt": "2026-12-13T06:59:40.245Z",
-      "sourceType": "X_FXTWITTER_V2_PROFILE",
+      "sourceType": "IMPUTED_LAST_OBSERVED",
       "followers": 3212,
       "following": 114,
       "posts": 7263,
@@ -4740,11 +4754,25 @@
       "providerPlatform": "x",
       "providerHandle": "seri_KLS0616",
       "providerName": "大川 世莉(KAWAII LAB. SOUTH)",
+      "viewsPrecision": null,
       "verified": false,
       "avatar": "https://pbs.twimg.com/profile_images/2109560374316113920/NEsw6DBs_normal.jpg",
+      "parserVersion": null,
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
-      "engagementMetric": null
+      "engagementMetric": null,
+      "imputed": true,
+      "imputationMethod": "LAST_OBSERVED_VALUE",
+      "imputedFromDate": "2026-12-13",
+      "imputedFromCapturedAt": "2026-12-13T06:59:40.245Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
+      "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
+      "acquisitionError": {
+        "error": "batch_failed",
+        "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
+      },
+      "retryBackoffMinutes": 60,
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "seri-ohkawa",
@@ -4780,14 +4808,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "seri-ohkawa",
@@ -4801,19 +4829,19 @@
       "handle": "seri_ohkawa0616",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@seri_ohkawa0616",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 2095,
+      "followers": 2096,
       "following": 84,
       "posts": 309,
-      "likes": 55583,
+      "likes": 55596,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@seri_ohkawa0616",
       "providerPlatform": "tiktok",
       "providerHandle": "seri_ohkawa0616",
       "providerName": "大川 世莉(KAWAII LAB. SOUTH)",
       "verified": false,
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/40d0aa6f015d5b79160184502e520d6a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=aba6fdc1&x-expires=1797267600&x-signature=x55fpPXi1gKjUCzXi%2F5exu7qftM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/40d0aa6f015d5b79160184502e520d6a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=58354ae5&x-expires=1797372000&x-signature=rnzff5FF0plzDb9vsZwv0r8Y1kM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4831,7 +4859,7 @@
       "platformId": null,
       "profileUrl": "https://x.com/ayaka_kls1202",
       "capturedAt": "2026-12-13T06:59:40.245Z",
-      "sourceType": "X_FXTWITTER_V2_PROFILE",
+      "sourceType": "IMPUTED_LAST_OBSERVED",
       "followers": 6588,
       "following": 114,
       "posts": 4967,
@@ -4841,11 +4869,25 @@
       "providerPlatform": "x",
       "providerHandle": "ayaka_KLS1202",
       "providerName": "門倉彩花（KAWAII LAB. SOUTH）",
+      "viewsPrecision": null,
       "verified": false,
       "avatar": "https://pbs.twimg.com/profile_images/2109560763149090816/4H2Dxm3A_normal.jpg",
+      "parserVersion": null,
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
-      "engagementMetric": null
+      "engagementMetric": null,
+      "imputed": true,
+      "imputationMethod": "LAST_OBSERVED_VALUE",
+      "imputedFromDate": "2026-12-13",
+      "imputedFromCapturedAt": "2026-12-13T06:59:40.245Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
+      "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
+      "acquisitionError": {
+        "error": "batch_failed",
+        "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
+      },
+      "retryBackoffMinutes": 60,
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "ayaka-kadokura",
@@ -4881,14 +4923,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "ayaka-kadokura",
@@ -4902,19 +4944,19 @@
       "handle": "ayaka_mon1202",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@ayaka_mon1202",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 15538,
-      "following": 106,
-      "posts": 495,
-      "likes": 513161,
+      "followers": 15573,
+      "following": 107,
+      "posts": 496,
+      "likes": 514872,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@ayaka_mon1202",
       "providerPlatform": "tiktok",
       "providerHandle": "ayaka_mon1202",
       "providerName": "門倉彩花（KAWAII LAB. SOUTH）",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/636f3236428076bc8cf88915bd5059ad~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=c4ac7dcc&x-expires=1797267600&x-signature=Qaf0hYFrOe4I2hVToT4qoNWeL%2BU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/636f3236428076bc8cf88915bd5059ad~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e6dfa2e7&x-expires=1797372000&x-signature=mqgznffFnR4T2x%2FYeHfhT3fn6Zk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -4953,14 +4995,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-09",
       "imputedFromCapturedAt": "2026-12-09T01:11:44.526Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "iroha-sawamura",
@@ -4996,14 +5038,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "iroha-sawamura",
@@ -5017,19 +5059,19 @@
       "handle": "iroha_sawamura",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@iroha_sawamura",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 96082,
+      "followers": 96192,
       "following": 100,
       "posts": 737,
-      "likes": 4238962,
+      "likes": 4239148,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@iroha_sawamura",
       "providerPlatform": "tiktok",
       "providerHandle": "iroha_sawamura",
       "providerName": "澤村 いろは(KAWAII LAB. SOUTH)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/fe158f67ea8572ed541ebea5702adb90~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=3dc85b7c&x-expires=1797267600&x-signature=FWeTF7IkjHzRLTPKmyjohewVb%2Fc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/fe158f67ea8572ed541ebea5702adb90~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ef027435&x-expires=1797372000&x-signature=bJXL1tSxCYCYekMaxPUKHvT57Qw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -5068,14 +5110,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "aiko-hamasaki",
@@ -5111,14 +5153,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "aiko-hamasaki",
@@ -5132,19 +5174,19 @@
       "handle": "ailuvly",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@ailuvly",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
       "followers": 1124,
       "following": 14,
       "posts": 21,
-      "likes": 11327,
+      "likes": 11329,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@ailuvly",
       "providerPlatform": "tiktok",
       "providerHandle": "ailuvly",
       "providerName": "𝒜",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ddcf39580efaa587786fc50da7382eed~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=9c1b61c5&x-expires=1797267600&x-signature=zmmowBvc6q91%2Fqvt06Hm6psI7gU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ddcf39580efaa587786fc50da7382eed~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=9df5baad&x-expires=1797372000&x-signature=PjC17P5FbhwVo9Vfec%2FRszSbhz4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -5183,14 +5225,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "nana-matsuda",
@@ -5226,14 +5268,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "nana-matsuda",
@@ -5247,19 +5289,19 @@
       "handle": "nana_kawaiilab",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@nana_kawaiilab",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 8661,
+      "followers": 8693,
       "following": 106,
-      "posts": 465,
-      "likes": 321985,
+      "posts": 466,
+      "likes": 322915,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@nana_kawaiilab",
       "providerPlatform": "tiktok",
       "providerHandle": "nana_kawaiilab",
       "providerName": "松田 奈々（KAWAII LAB. SOUTH）",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/225699a492282b1930d422329e6bda5f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=dd4533a7&x-expires=1797267600&x-signature=fju%2FVW7FByq212b7R%2BRtExHINjs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/225699a492282b1930d422329e6bda5f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=576e49c1&x-expires=1797372000&x-signature=tYAEjcdewFg5zSfCnap6NeZwRzw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -5298,14 +5340,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-09",
       "imputedFromCapturedAt": "2026-12-09T12:43:08.334Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "mene-morino",
@@ -5341,14 +5383,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "mene-morino",
@@ -5362,19 +5404,19 @@
       "handle": "mene_0114",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@mene_0114",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 3272,
+      "followers": 3278,
       "following": 70,
       "posts": 265,
-      "likes": 72164,
+      "likes": 72178,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@mene_0114",
       "providerPlatform": "tiktok",
       "providerHandle": "mene_0114",
       "providerName": "森野めね(KAWAII LAB. SOUTH)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/f3b0693380d08e95595c8e4d9b158e32~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=723c8ccd&x-expires=1797267600&x-signature=IDaO1l0SW3N6Y9eR%2FDWkGdicZek%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/f3b0693380d08e95595c8e4d9b158e32~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e198c564&x-expires=1797372000&x-signature=heLsJVbYyeQdL%2BT96y7uIAfbHOY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -5413,14 +5455,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "mao-kuroda",
@@ -5456,14 +5498,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "mao-kuroda",
@@ -5477,19 +5519,19 @@
       "handle": "kurodamao",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@kurodamao",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 3625,
-      "following": 85,
-      "posts": 316,
-      "likes": 117830,
+      "followers": 3644,
+      "following": 86,
+      "posts": 317,
+      "likes": 118378,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@kurodamao",
       "providerPlatform": "tiktok",
       "providerHandle": "kurodamao",
       "providerName": "黒田真央(KAWAII LAB. SOUTH)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c1d8f35e2c8a723a8196765e514ea345~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=bd90a84a&x-expires=1797267600&x-signature=5SYJgDNmOycctToAHlvltnsG6Eg%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c1d8f35e2c8a723a8196765e514ea345~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5c553e04&x-expires=1797372000&x-signature=nDmqjqCOnqIsOyzvvzY73MXaHik%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -5528,14 +5570,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "kaede-fukumoto",
@@ -5571,14 +5613,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "kaede-fukumoto",
@@ -5592,19 +5634,19 @@
       "handle": "kaede_kls018",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@kaede_kls018",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 2510,
+      "followers": 2521,
       "following": 126,
-      "posts": 283,
-      "likes": 76620,
+      "posts": 284,
+      "likes": 77021,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@kaede_kls018",
       "providerPlatform": "tiktok",
       "providerHandle": "kaede_kls018",
       "providerName": "福本楓 (KAWAII LAB. SOUTH)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/25ba32c0faf5487c4cc26259e1a4e3ce~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=0aacba2a&x-expires=1797267600&x-signature=9d%2Fg0qdOooOKGhc1I8FrNPd2buE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/25ba32c0faf5487c4cc26259e1a4e3ce~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=28baea3c&x-expires=1797372000&x-signature=7t8w7Y5lgxJMo0OFPDPh7nDC85A%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -5642,14 +5684,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "more-star",
@@ -5684,14 +5726,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "more-star",
@@ -5704,19 +5746,19 @@
       "handle": "more_star_",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@more_star_",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 67234,
+      "followers": 67400,
       "following": 16,
-      "posts": 1578,
-      "likes": 5746505,
+      "posts": 1582,
+      "likes": 5772596,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@more_star_",
       "providerPlatform": "tiktok",
       "providerHandle": "more_star_",
       "providerName": "MORE STAR",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/127cfb010f82f6626d9512639bb71829~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=3a1b47fa&x-expires=1797267600&x-signature=NdmtOra46H9Xjng44xmV2GRCEeY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/127cfb010f82f6626d9512639bb71829~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=f5d0329b&x-expires=1797372000&x-signature=uPtQj3qb8eQVjdd%2FDJ8KRdk0XDc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -5732,17 +5774,17 @@
       "handle": "@MORE_STAR1212",
       "platformId": null,
       "profileUrl": "https://www.youtube.com/@MORE_STAR1212",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/@MORE_STAR1212/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
       "providerHandle": "@MORE_STAR1212",
       "providerName": "MORE STAR",
-      "followers": 68600,
+      "followers": 69600,
       "following": null,
-      "posts": 557,
+      "posts": 561,
       "likes": null,
-      "views": 16969811,
+      "views": 17248053,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/CVwuCV1tyCfdj1WvSQxZBonGeE4a_O7MuvKEw5_3n-NnnKKZG-NhlDFEqsl7xUxT_S-ywDB-=s900-c-k-c0x00ffffff-no-rj",
@@ -5785,14 +5827,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "cocona-arai",
@@ -5828,14 +5870,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "cocona-arai",
@@ -5849,19 +5891,19 @@
       "handle": "coconadayo25",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@coconadayo25",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 26330,
+      "followers": 26372,
       "following": 116,
-      "posts": 916,
-      "likes": 1050418,
+      "posts": 917,
+      "likes": 1053448,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@coconadayo25",
       "providerPlatform": "tiktok",
       "providerHandle": "coconadayo25",
       "providerName": "新井心菜(MORESTAR)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/badf94e7ad80af6fd4749c36a37ad189~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=cf302977&x-expires=1797267600&x-signature=XFbuhbA2sg3cJYXXDH36hlwuNp8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/badf94e7ad80af6fd4749c36a37ad189~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ebe33613&x-expires=1797372000&x-signature=%2B3iW%2Fbmmw4q3JgpH9sod3Eb0TkM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -5900,14 +5942,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "marin-endo",
@@ -5943,14 +5985,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "marin-endo",
@@ -5964,19 +6006,19 @@
       "handle": "marin_____3",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@marin_____3",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 155013,
+      "followers": 155199,
       "following": 624,
-      "posts": 1033,
-      "likes": 7023825,
+      "posts": 1034,
+      "likes": 7039109,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@marin_____3",
       "providerPlatform": "tiktok",
       "providerHandle": "marin_____3",
       "providerName": "まりん。(MORE STAR)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/8a820e219b6d8f2d7b50b6b0a6d24d29~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=03adaf74&x-expires=1797267600&x-signature=vFA5TZN9UzACwL6JPElWSZappUE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/8a820e219b6d8f2d7b50b6b0a6d24d29~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=3c7fde03&x-expires=1797372000&x-signature=PLOwPQANiYntF4C4DZ%2BH9%2B24CHo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -6015,14 +6057,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-08",
       "imputedFromCapturedAt": "2026-12-08T03:50:39.229Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "nanaka-sasahara",
@@ -6058,14 +6100,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "nanaka-sasahara",
@@ -6079,19 +6121,19 @@
       "handle": "nanaka.0707",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@nanaka.0707",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 21496,
+      "followers": 21546,
       "following": 266,
-      "posts": 621,
-      "likes": 995452,
+      "posts": 622,
+      "likes": 998457,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@nanaka.0707",
       "providerPlatform": "tiktok",
       "providerHandle": "nanaka.0707",
       "providerName": "笹原なな花",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c4a23ce453335a353dd00dcffc99f61f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=8a47f750&x-expires=1797267600&x-signature=1KhGKWW2%2FMgWtAgqRVTHJFl%2Bq60%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/c4a23ce453335a353dd00dcffc99f61f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=077f7866&x-expires=1797372000&x-signature=MSEg4hlbs4jONOY6XQ9YOf3sM%2Bo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -6130,14 +6172,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "karin-suzuki",
@@ -6173,14 +6215,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "karin-suzuki",
@@ -6194,19 +6236,19 @@
       "handle": "suzuki_karin",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@suzuki_karin",
-      "capturedAt": "2026-12-13T07:00:28.919Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 19963,
+      "followers": 19966,
       "following": 180,
       "posts": 478,
-      "likes": 653242,
+      "likes": 653314,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@suzuki_karin",
       "providerPlatform": "tiktok",
       "providerHandle": "suzuki_karin",
       "providerName": "鈴木花梨",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/09f3a94bb4b36c41814a9d3b4eea4e5e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=dc523adb&x-expires=1797318000&x-signature=65ztk82nU3NvmbP4a6I8fBqqQQA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/09f3a94bb4b36c41814a9d3b4eea4e5e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=0b35e24e&x-expires=1797372000&x-signature=cA0u3we8dA0oFaw%2FeanQHvM3r0Q%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -6245,14 +6287,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "yuna-takanashi",
@@ -6288,14 +6330,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "yuna-takanashi",
@@ -6309,19 +6351,19 @@
       "handle": "yuna4_0918",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@yuna4_0918",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 34205,
+      "followers": 34269,
       "following": 100,
       "posts": 474,
-      "likes": 1445182,
+      "likes": 1448403,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@yuna4_0918",
       "providerPlatform": "tiktok",
       "providerHandle": "yuna4_0918",
       "providerName": "高梨ゆな",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7e879b8cf1a28a4a0527254956032b91~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=eff95bff&x-expires=1797267600&x-signature=CRaJEOYH0pVEOP1H8mH3e0MqTLU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/7e879b8cf1a28a4a0527254956032b91~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=f832a5e9&x-expires=1797372000&x-signature=y7q6IU5MgKE%2BAYYILdchE%2BFlSFo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -6360,14 +6402,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "kohaku-nakayama",
@@ -6403,14 +6445,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "kohaku-nakayama",
@@ -6424,19 +6466,19 @@
       "handle": "kohaku_si2",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@kohaku_si2",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 58309,
+      "followers": 58323,
       "following": 95,
-      "posts": 521,
-      "likes": 1555504,
+      "posts": 522,
+      "likes": 1557433,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@kohaku_si2",
       "providerPlatform": "tiktok",
       "providerHandle": "kohaku_si2",
       "providerName": "中山こはく",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/eafb6672be8896d4b72e1291c0eb017b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=088a9b70&x-expires=1797267600&x-signature=eav%2BA5YrBMdtwGJsRcSqXXitO3U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/eafb6672be8896d4b72e1291c0eb017b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=41adaa41&x-expires=1797372000&x-signature=oFCGfZn%2BjwOlDUCd1sSlDAwkEPM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -6475,14 +6517,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "sora-hagita",
@@ -6518,14 +6560,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "sora-hagita",
@@ -6539,19 +6581,19 @@
       "handle": "hagita_sora_",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@hagita_sora_",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 29934,
-      "following": 152,
-      "posts": 934,
-      "likes": 1453036,
+      "followers": 30130,
+      "following": 160,
+      "posts": 935,
+      "likes": 1456869,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@hagita_sora_",
       "providerPlatform": "tiktok",
       "providerHandle": "hagita_sora_",
       "providerName": "はぎた そら (MORESTAR)",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/95b60f870ee8bc4724544d4d5320eb9e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e21ca088&x-expires=1797267600&x-signature=ZXDF7gSVJk47%2BSITXPCY%2FeRTIYo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/95b60f870ee8bc4724544d4d5320eb9e~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=409aa78c&x-expires=1797372000&x-signature=X%2FqazpYN5TWhqo12yRWwJSP0qW8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -6590,14 +6632,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "ami-morita",
@@ -6633,14 +6675,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "ami-morita",
@@ -6654,19 +6696,19 @@
       "handle": "ami_morita_",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@ami_morita_",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 23513,
+      "followers": 23539,
       "following": 129,
-      "posts": 497,
-      "likes": 786030,
+      "posts": 498,
+      "likes": 788115,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@ami_morita_",
       "providerPlatform": "tiktok",
       "providerHandle": "ami_morita_",
       "providerName": "あみちゃんちゃんまる",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ffe3c4f4ba741fa2047645f2819d8b67~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=a14b6c87&x-expires=1797267600&x-signature=jsgncZC0joFANcBJcJYS4rsJpzE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ffe3c4f4ba741fa2047645f2819d8b67~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=b4c362d7&x-expires=1797372000&x-signature=VDod5icf81taQy0whpYXeQXm2hw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -6705,14 +6747,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "rushia-yamamoto",
@@ -6748,14 +6790,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "rushia-yamamoto",
@@ -6769,19 +6811,19 @@
       "handle": "ruushia_",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@ruushia_",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 41647,
+      "followers": 41638,
       "following": 239,
       "posts": 263,
-      "likes": 1040053,
+      "likes": 1040183,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@ruushia_",
       "providerPlatform": "tiktok",
       "providerHandle": "ruushia_",
       "providerName": "山本るしあ 【7月7日に豊洲PITでワンマンライブします】",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9e78905b2ae4d3b0dec9d0466a19b4c0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=43b204b3&x-expires=1797267600&x-signature=CvKfVCGWkjR444qa855SzQhLeu4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/9e78905b2ae4d3b0dec9d0466a19b4c0~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=b6295c2b&x-expires=1797372000&x-signature=pdSI%2FRRMCMsXf0TC2Ust9gQCH%2Bk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -6819,14 +6861,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "piki",
@@ -6861,14 +6903,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "piki",
@@ -6881,19 +6923,19 @@
       "handle": "piki__official",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@piki__official",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 165926,
+      "followers": 165907,
       "following": 2,
       "posts": 347,
-      "likes": 7994754,
+      "likes": 7995237,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@piki__official",
       "providerPlatform": "tiktok",
       "providerHandle": "piki__official",
       "providerName": "PiKi",
       "verified": true,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e20661f73e4fff9bbb78b375da63dd7d~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=9b7dd86a&x-expires=1797267600&x-signature=X3tJrLux%2FDawnwQeDN8Ll75bM48%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/e20661f73e4fff9bbb78b375da63dd7d~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=fd16b718&x-expires=1797372000&x-signature=iCmBRajFLB7wUJ9pjOTLABf1rZ0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -6909,7 +6951,7 @@
       "handle": "@PiKi_officialchannel",
       "platformId": null,
       "profileUrl": "https://www.youtube.com/@PiKi_officialchannel",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/@PiKi_officialchannel/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
@@ -6960,14 +7002,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "kawaii-lab",
@@ -7001,14 +7043,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "kawaii-lab",
@@ -7020,7 +7062,7 @@
       "handle": "@KAWAII_LAB_OFFICIAL",
       "platformId": "UCW8Q9LBGGBgK6a-u0C0h95A",
       "profileUrl": "https://www.youtube.com/channel/UCW8Q9LBGGBgK6a-u0C0h95A",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/channel/UCW8Q9LBGGBgK6a-u0C0h95A/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
@@ -7028,9 +7070,9 @@
       "providerName": "KAWAII LAB.",
       "followers": 588000,
       "following": null,
-      "posts": 835,
+      "posts": 838,
       "likes": null,
-      "views": 727623504,
+      "views": 728229628,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/xaJJqswwQrQ-uR7sMnSpeoaYQYKI-BeVwxO6_Gj5KMDJLuT1-eyK_k5ZItv7PE-7J2x_P4mO=s900-c-k-c0x00ffffff-no-rj",
@@ -7072,14 +7114,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "sweet-steady",
@@ -7114,14 +7156,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "sweet-steady",
@@ -7134,19 +7176,19 @@
       "handle": "sweet_steady",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@sweet_steady",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 155580,
+      "followers": 155722,
       "following": 12,
-      "posts": 3260,
-      "likes": 16888289,
+      "posts": 3265,
+      "likes": 16920444,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@sweet_steady",
       "providerPlatform": "tiktok",
       "providerHandle": "sweet_steady",
       "providerName": "SWEET STEADY",
       "verified": false,
-      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/27b55b1d39514dce2d1d40354053d2ec~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=1cfa11a8&x-expires=1797267600&x-signature=DxZ3nny%2BTgDus5zglRaqPcAFHpY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/27b55b1d39514dce2d1d40354053d2ec~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=5eebab02&x-expires=1797372000&x-signature=xmmq%2FlXT2yENc8o%2B6Zo%2FFiX0bi8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -7162,17 +7204,17 @@
       "handle": "@SWEET_STEADY",
       "platformId": null,
       "profileUrl": "https://www.youtube.com/@SWEET_STEADY",
-      "capturedAt": "2026-12-12T17:24:25.189Z",
+      "capturedAt": "2026-12-13T22:40:10.518Z",
       "sourceType": "YOUTUBE_PUBLIC_ABOUT",
       "sourceUrl": "https://www.youtube.com/@SWEET_STEADY/about?hl=en&persist_hl=1",
       "providerPlatform": "youtube",
       "providerHandle": "@SWEET_STEADY",
       "providerName": "SWEET STEADY ",
-      "followers": 410000,
+      "followers": 411000,
       "following": null,
-      "posts": 2817,
+      "posts": 2828,
       "likes": null,
-      "views": 196439833,
+      "views": 197048900,
       "viewsPrecision": "PUBLIC_EXACT",
       "verified": null,
       "avatar": "https://yt3.googleusercontent.com/UxzVKjaZZoAc-bOiesRVGSU5H46eMCBpTtrPZH-V9k662vuyUnw1tJ5w0m1QmO0x3cNZuf-W=s900-c-k-c0x00ffffff-no-rj",
@@ -7215,14 +7257,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "ayu-okuda",
@@ -7258,14 +7300,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "ayu-okuda",
@@ -7279,19 +7321,19 @@
       "handle": "okudaayu",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@okudaayu",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 193483,
+      "followers": 193472,
       "following": 91,
       "posts": 76,
-      "likes": 2785590,
+      "likes": 2785627,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@okudaayu",
       "providerPlatform": "tiktok",
       "providerHandle": "okudaayu",
       "providerName": "okudaayu",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/12afc39a35f7039dd7b33bab6ba0ebb5~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ca5dd983&x-expires=1797267600&x-signature=SkLtwWmwhW3FhLUpGW6MOfjfEJ8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/12afc39a35f7039dd7b33bab6ba0ebb5~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=afc54ad0&x-expires=1797372000&x-signature=qe4w0FPIeujr813%2BnakPgSyEaRQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -7330,14 +7372,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "yui-otoi",
@@ -7373,14 +7415,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "yui-otoi",
@@ -7394,19 +7436,19 @@
       "handle": "otoi_yui_19",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@otoi_yui_19",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 302925,
+      "followers": 302960,
       "following": 210,
-      "posts": 1542,
-      "likes": 6131505,
+      "posts": 1544,
+      "likes": 6140756,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@otoi_yui_19",
       "providerPlatform": "tiktok",
       "providerHandle": "otoi_yui_19",
       "providerName": "おゆ。",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/bc761217f1fc13f88c38c7e3c5a82a9c~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=2cebfeb9&x-expires=1797267600&x-signature=KpNsyjz7UF%2F0wxr%2BO6y9ots%2BlIw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/bc761217f1fc13f88c38c7e3c5a82a9c~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e69a2b42&x-expires=1797372000&x-signature=xeLAj327CgfOxcYezkGQp8II9rk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -7445,14 +7487,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-10",
       "imputedFromCapturedAt": "2026-12-10T03:43:20.317Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "natsuka-kurita",
@@ -7488,14 +7530,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "natsuka-kurita",
@@ -7509,19 +7551,19 @@
       "handle": "n_wanwan3",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@n_wanwan3",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 66274,
+      "followers": 66387,
       "following": 103,
       "posts": 374,
-      "likes": 1618146,
+      "likes": 1618739,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@n_wanwan3",
       "providerPlatform": "tiktok",
       "providerHandle": "n_wanwan3",
       "providerName": "栗田なつか",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/40b9e0e4db1cac12d0e5d3cce3c4dde6~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=f78b69e5&x-expires=1797267600&x-signature=zBi27nQQm%2F2z1Nw24FSOcf3kDY0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/40b9e0e4db1cac12d0e5d3cce3c4dde6~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=e584df57&x-expires=1797372000&x-signature=1l%2BxxPEv1EsfBfg1xAr2DCISbF4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -7560,14 +7602,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-09",
       "imputedFromCapturedAt": "2026-12-09T01:11:44.526Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "rise-shiokawa",
@@ -7603,14 +7645,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "rise-shiokawa",
@@ -7624,19 +7666,19 @@
       "handle": "rise_7",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@rise_7",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 104369,
+      "followers": 104701,
       "following": 145,
-      "posts": 599,
-      "likes": 3184169,
+      "posts": 600,
+      "likes": 3190315,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@rise_7",
       "providerPlatform": "tiktok",
       "providerHandle": "rise_7",
       "providerName": "塩川莉世",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/3b6d25f988bb94b125dcf09d71f4331b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=3566ce16&x-expires=1797267600&x-signature=045P2hBjBiMyVGr9WzAgRl2YGic%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/3b6d25f988bb94b125dcf09d71f4331b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=75869c62&x-expires=1797372000&x-signature=Gei4fQ8OsHQ%2BTUj%2FJbl3xAVKRQI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -7675,14 +7717,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "nagisa-shoji",
@@ -7718,14 +7760,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "nagisa-shoji",
@@ -7739,19 +7781,19 @@
       "handle": "nagyu_official",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@nagyu_official",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 33528,
+      "followers": 33544,
       "following": 56,
-      "posts": 467,
-      "likes": 804735,
+      "posts": 468,
+      "likes": 806056,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@nagyu_official",
       "providerPlatform": "tiktok",
       "providerHandle": "nagyu_official",
       "providerName": "庄司なぎさ",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/63f1ab740ea6e5ee96dbfd65da95f0bf~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ad0d9233&x-expires=1797267600&x-signature=12LZILCtV3kezCBqo6xYXDVH9lc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/63f1ab740ea6e5ee96dbfd65da95f0bf~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=43ee9b43&x-expires=1797372000&x-signature=oMoVlNF3hW7pYXUAxRrA5Lh9Pmw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -7790,14 +7832,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "mayumi-shiraishi",
@@ -7833,14 +7875,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "mayumi-shiraishi",
@@ -7854,19 +7896,19 @@
       "handle": "shiraishi_mayumi",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@shiraishi_mayumi",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 363049,
+      "followers": 363081,
       "following": 164,
-      "posts": 694,
-      "likes": 7287173,
+      "posts": 695,
+      "likes": 7296565,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@shiraishi_mayumi",
       "providerPlatform": "tiktok",
       "providerHandle": "shiraishi_mayumi",
       "providerName": "白石まゆみ SWEET STEADY",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ace08d3554190b4a80fa7381408da541~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=6f5abd0e&x-expires=1797267600&x-signature=625yiCEaS9%2BEXShRZib6Adox%2FUw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/ace08d3554190b4a80fa7381408da541~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=1c1d1fe4&x-expires=1797372000&x-signature=dvx74eJWbjMfHTyceFfNFfGH1L8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -7905,14 +7947,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-11",
       "imputedFromCapturedAt": "2026-12-10T18:58:35.293Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-13T08:03:04.267Z"
+      "nextRetryAt": "2026-12-13T23:46:55.239Z"
     },
     {
       "entitySlug": "sakina-yamauchi",
@@ -7948,14 +7990,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-13T07:03:04.267Z",
+      "imputedAt": "2026-12-13T22:46:55.239Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-13T13:03:04.267Z"
+      "nextRetryAt": "2026-12-14T04:46:55.239Z"
     },
     {
       "entitySlug": "sakina-yamauchi",
@@ -7969,19 +8011,19 @@
       "handle": "sakina_yamauchi",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@sakina_yamauchi",
-      "capturedAt": "2026-12-12T17:27:41.141Z",
+      "capturedAt": "2026-12-13T22:43:39.227Z",
       "sourceType": "TIKTOK_PUBLIC_HYDRATION_STATSV2",
-      "followers": 41966,
+      "followers": 41992,
       "following": 96,
-      "posts": 512,
-      "likes": 1064847,
+      "posts": 513,
+      "likes": 1066536,
       "views": null,
       "sourceUrl": "https://www.tiktok.com/@sakina_yamauchi",
       "providerPlatform": "tiktok",
       "providerHandle": "sakina_yamauchi",
       "providerName": "さきなてん（22）",
       "verified": false,
-      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18644361fd5b0fbc42e4e4b64b495e30~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=af9dc0d6&x-expires=1797267600&x-signature=pc3TpLZqGDQR1onaBa6T1kKr31w%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast8",
+      "avatar": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-avt-0068/18644361fd5b0fbc42e4e4b64b495e30~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=9640&refresh_token=ed08fb7e&x-expires=1797372000&x-signature=mxE6Szb6dPaYFeESU4UpAjDEu1E%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=useast5",
       "audienceMetric": "FOLLOWERS",
       "precision": "PUBLIC_EXACT",
       "engagementMetric": "TOTAL_LIKES"
@@ -7991,19 +8033,19 @@
     "yuika-shimasaki:INSTAGRAM:_yuikachamu_: Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}",
     "yuika-shimasaki:TIKTOK:_yuikachamu_: Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
   ],
-  "lastAttemptAt": "2026-12-13T07:01:27.010Z",
-  "retryAttempts": 3,
+  "lastAttemptAt": "2026-12-13T22:45:17.214Z",
+  "retryAttempts": 1,
   "observedComplete": false,
-  "observedSuccessful": 79,
-  "imputed": 131,
-  "lastFallbackAt": "2026-12-13T07:00:28.919Z",
+  "observedSuccessful": 76,
+  "imputed": 134,
+  "lastFallbackAt": "2026-12-13T22:43:39.227Z",
   "fallbackRouteHealth": {
-    "attemptedAt": "2026-12-13T07:00:28.919Z",
+    "attemptedAt": "2026-12-13T22:43:39.227Z",
     "routes": {
       "X_PUBLIC_SYNDICATION": {
-        "attempts": 63,
+        "attempts": 66,
         "success": 0,
-        "failed": 63,
+        "failed": 66,
         "lastError": "X syndication returned invalid JSON: "
       },
       "INSTAGRAM_ANONYMOUS_MULTIHOST": {
@@ -8013,16 +8055,16 @@
         "lastError": "i.instagram.com web_profile_info HTTP 429:  | www.instagram.com web_profile_info HTTP 429:  | Instagram feed-by-username HTTP 403: {\"message\":\"We're sorry, but something went wrong. Please try again.\",\"status_code\":\"403\",\"status\":\"fail\"}"
       },
       "TIKTOK_PUBLIC_HYDRATION": {
-        "attempts": 3,
-        "success": 1,
+        "attempts": 67,
+        "success": 65,
         "failed": 2,
         "lastError": "TikTok userInfo/statsV2 followerCount missing"
       }
     }
   },
-  "instagramCffiAttemptAt": "2026-12-13T07:00:37.333Z",
+  "instagramCffiAttemptAt": "2026-12-13T22:44:24.676Z",
   "instagramCffiRouteHealth": {
-    "attemptedAt": "2026-12-13T07:00:37.333Z",
+    "attemptedAt": "2026-12-13T22:44:24.676Z",
     "route": "CURL_CFFI_WEB_PROFILE_INFO",
     "authenticated": false,
     "targets": 68,
@@ -8041,9 +8083,9 @@
       "@sakina_yamauchi: HTTP Error 404: "
     ]
   },
-  "instagramMirrorAttemptAt": "2026-12-13T07:02:45.419Z",
+  "instagramMirrorAttemptAt": "2026-12-13T22:46:36.338Z",
   "instagramMirrorRouteHealth": {
-    "attemptedAt": "2026-12-13T07:02:45.419Z",
+    "attemptedAt": "2026-12-13T22:46:36.338Z",
     "routes": {
       "INSTAGRAM_WOOMY_PUBLIC_MIRROR": {
         "attempts": 2,
@@ -8059,16 +8101,5 @@
       }
     }
   },
-  "imputedAt": "2026-12-13T07:03:04.267Z",
-  "lastFxTwitterFallbackAt": "2026-12-13T06:59:40.245Z",
-  "xFxTwitterHealth": {
-    "attempted": 66,
-    "success": 3,
-    "failed": 63,
-    "lastErrors": [
-      "nagisa_ss1029: FxTwitter HTTP 404 code=404: User not found",
-      "mayumi_ss1227: FxTwitter HTTP 404 code=404: User not found",
-      "sakina_ss0229: FxTwitter HTTP 404 code=404: User not found"
-    ]
-  }
+  "imputedAt": "2026-12-13T22:46:55.239Z"
 }
