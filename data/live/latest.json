@@ -63,14 +63,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "candy-tune",
@@ -105,14 +105,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "candy-tune",
@@ -235,14 +235,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "rino-fukuyama",
@@ -336,14 +336,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "mizuki-kirihara",
@@ -408,14 +408,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "natsu-minami",
@@ -451,14 +451,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "natsu-minami",
@@ -552,14 +552,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "nanako-ogawa",
@@ -624,14 +624,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "kotomi-tachibana",
@@ -667,14 +667,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "kotomi-tachibana",
@@ -710,14 +710,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-09-14",
       "imputedFromCapturedAt": "2026-09-13T17:12:53.079Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "shizuka-miyano",
@@ -782,14 +782,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "shizuka-miyano",
@@ -883,14 +883,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "bibian-murakawa",
@@ -985,14 +985,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-24T15:14:03.042Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "cutie-street",
@@ -1027,14 +1027,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "cutie-street",
@@ -1157,14 +1157,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "risa-furusawa",
@@ -1229,14 +1229,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "aika-sano",
@@ -1272,14 +1272,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "aika-sano",
@@ -1344,14 +1344,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "kana-itakura",
@@ -1387,14 +1387,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "kana-itakura",
@@ -1459,14 +1459,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "ayano-masuda",
@@ -1502,14 +1502,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "ayano-masuda",
@@ -1574,14 +1574,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "emiru-kawamoto",
@@ -1617,14 +1617,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "emiru-kawamoto",
@@ -1689,14 +1689,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "miyu-umeda",
@@ -1732,14 +1732,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "miyu-umeda",
@@ -1804,14 +1804,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "nagisa-manabe",
@@ -1847,14 +1847,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "nagisa-manabe",
@@ -1919,14 +1919,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "haruka-sakuraba",
@@ -1962,14 +1962,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "haruka-sakuraba",
@@ -2033,14 +2033,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "fruits-zipper",
@@ -2075,14 +2075,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "fruits-zipper",
@@ -2176,14 +2176,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "amane-tsukiashi",
@@ -2219,14 +2219,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "amane-tsukiashi",
@@ -2351,14 +2351,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "suzuka-chinzei",
@@ -2454,14 +2454,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "yui-sakurai",
@@ -2497,14 +2497,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "yui-sakurai",
@@ -2569,14 +2569,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "luna-nakagawa",
@@ -2612,14 +2612,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "luna-nakagawa",
@@ -2713,14 +2713,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "mana-manaka",
@@ -2785,14 +2785,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "karen-matsumoto",
@@ -2828,14 +2828,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "karen-matsumoto",
@@ -2900,14 +2900,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "noel-hayase",
@@ -2943,14 +2943,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "noel-hayase",
@@ -3045,14 +3045,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "kawaii-lab-mates",
@@ -3116,14 +3116,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "momo-aoshima",
@@ -3159,14 +3159,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "momo-aoshima",
@@ -3231,14 +3231,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "erena-itami",
@@ -3274,14 +3274,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "erena-itami",
@@ -3346,14 +3346,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "konomi-kato",
@@ -3389,14 +3389,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "konomi-kato",
@@ -3461,14 +3461,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "shui-sato",
@@ -3504,14 +3504,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "shui-sato",
@@ -3576,14 +3576,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "yuika-shimasaki",
@@ -3597,7 +3597,7 @@
       "handle": "_yuikachamu_",
       "platformId": null,
       "profileUrl": "https://www.instagram.com/_yuikachamu_/",
-      "capturedAt": "2026-12-26T03:41:17.975Z",
+      "capturedAt": "2026-12-26T10:38:37.857Z",
       "sourceType": "PULSE_PUBLIC_PROFILE",
       "followers": null,
       "following": null,
@@ -3619,7 +3619,7 @@
       "handle": "_yuikachamu_",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@_yuikachamu_",
-      "capturedAt": "2026-12-26T03:41:17.975Z",
+      "capturedAt": "2026-12-26T10:38:37.857Z",
       "sourceType": "PULSE_PUBLIC_PROFILE",
       "followers": null,
       "following": null,
@@ -3692,14 +3692,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "saki-sogawa",
@@ -3764,14 +3764,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "kaho-takayama",
@@ -3807,14 +3807,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "kaho-takayama",
@@ -3879,14 +3879,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "lilica-tsuji",
@@ -3922,14 +3922,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "lilica-tsuji",
@@ -3994,14 +3994,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "leona-nakamori",
@@ -4037,14 +4037,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "leona-nakamori",
@@ -4109,14 +4109,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T07:02:01.940Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "keina-hashimoto",
@@ -4152,14 +4152,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "keina-hashimoto",
@@ -4224,14 +4224,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "coco-yamashita",
@@ -4267,14 +4267,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "coco-yamashita",
@@ -4339,14 +4339,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "kanon-yokoyama",
@@ -4382,14 +4382,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "kanon-yokoyama",
@@ -4453,14 +4453,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "kawaii-lab-south",
@@ -4524,14 +4524,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "koharu-arimura",
@@ -4567,14 +4567,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "koharu-arimura",
@@ -4639,14 +4639,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "seri-ohkawa",
@@ -4682,14 +4682,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "seri-ohkawa",
@@ -4754,14 +4754,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "ayaka-kadokura",
@@ -4797,14 +4797,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "ayaka-kadokura",
@@ -4869,14 +4869,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "iroha-sawamura",
@@ -4912,14 +4912,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "iroha-sawamura",
@@ -4984,14 +4984,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "aiko-hamasaki",
@@ -5027,14 +5027,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "aiko-hamasaki",
@@ -5099,14 +5099,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "nana-matsuda",
@@ -5142,14 +5142,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "nana-matsuda",
@@ -5214,14 +5214,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "mene-morino",
@@ -5257,14 +5257,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "mene-morino",
@@ -5329,14 +5329,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "mao-kuroda",
@@ -5372,14 +5372,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "mao-kuroda",
@@ -5473,14 +5473,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "kaede-fukumoto",
@@ -5572,14 +5572,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "more-star",
@@ -5673,14 +5673,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "cocona-arai",
@@ -5716,14 +5716,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "cocona-arai",
@@ -5788,14 +5788,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "marin-endo",
@@ -5831,14 +5831,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "marin-endo",
@@ -5903,14 +5903,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "nanaka-sasahara",
@@ -5946,14 +5946,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "nanaka-sasahara",
@@ -6018,14 +6018,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "karin-suzuki",
@@ -6061,14 +6061,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "karin-suzuki",
@@ -6133,14 +6133,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "yuna-takanashi",
@@ -6176,14 +6176,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-27",
       "imputedFromCapturedAt": "2026-10-26T19:28:03.508Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "yuna-takanashi",
@@ -6248,14 +6248,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-24T15:14:03.042Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "kohaku-nakayama",
@@ -6291,14 +6291,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "kohaku-nakayama",
@@ -6363,14 +6363,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "sora-hagita",
@@ -6406,14 +6406,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "sora-hagita",
@@ -6478,14 +6478,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "ami-morita",
@@ -6521,14 +6521,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "ami-morita",
@@ -6593,14 +6593,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "rushia-yamamoto",
@@ -6636,14 +6636,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "rushia-yamamoto",
@@ -6707,14 +6707,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "piki",
@@ -6749,14 +6749,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "piki",
@@ -6848,14 +6848,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "kawaii-lab",
@@ -6889,14 +6889,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "kawaii-lab",
@@ -6960,14 +6960,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "sweet-steady",
@@ -7002,14 +7002,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "sweet-steady",
@@ -7103,14 +7103,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "ayu-okuda",
@@ -7146,14 +7146,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "ayu-okuda",
@@ -7218,14 +7218,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "yui-otoi",
@@ -7261,14 +7261,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "yui-otoi",
@@ -7333,14 +7333,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "natsuka-kurita",
@@ -7376,14 +7376,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "natsuka-kurita",
@@ -7448,14 +7448,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "rise-shiokawa",
@@ -7491,14 +7491,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "rise-shiokawa",
@@ -7563,14 +7563,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "nagisa-shoji",
@@ -7606,14 +7606,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "nagisa-shoji",
@@ -7678,14 +7678,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-24T20:38:51.808Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "mayumi-shiraishi",
@@ -7721,14 +7721,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "mayumi-shiraishi",
@@ -7793,14 +7793,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-12-25",
       "imputedFromCapturedAt": "2026-12-25T00:44:34.841Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2026-12-26T04:42:55.853Z"
+      "nextRetryAt": "2026-12-26T11:40:14.910Z"
     },
     {
       "entitySlug": "sakina-yamauchi",
@@ -7836,14 +7836,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-10-26",
       "imputedFromCapturedAt": "2026-10-25T16:03:13.724Z",
-      "imputedAt": "2026-12-26T03:42:55.853Z",
+      "imputedAt": "2026-12-26T10:40:14.910Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 360,
-      "nextRetryAt": "2026-12-26T09:42:55.853Z"
+      "nextRetryAt": "2026-12-26T16:40:14.910Z"
     },
     {
       "entitySlug": "sakina-yamauchi",
@@ -7879,8 +7879,8 @@
     "yuika-shimasaki:INSTAGRAM:_yuikachamu_: Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}",
     "yuika-shimasaki:TIKTOK:_yuikachamu_: Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
   ],
-  "lastAttemptAt": "2026-12-26T03:41:17.975Z",
-  "retryAttempts": 5,
+  "lastAttemptAt": "2026-12-26T10:38:37.857Z",
+  "retryAttempts": 7,
   "observedComplete": false,
   "observedSuccessful": 87,
   "imputed": 123,
@@ -7895,9 +7895,9 @@
       "sakina_ss0229: FxTwitter HTTP 404 code=404: User not found"
     ]
   },
-  "lastFallbackAt": "2026-12-26T03:40:12.041Z",
+  "lastFallbackAt": "2026-12-26T10:37:40.238Z",
   "fallbackRouteHealth": {
-    "attemptedAt": "2026-12-26T03:40:12.041Z",
+    "attemptedAt": "2026-12-26T10:37:40.238Z",
     "routes": {
       "X_PUBLIC_SYNDICATION": {
         "attempts": 55,
@@ -7919,9 +7919,9 @@
       }
     }
   },
-  "instagramCffiAttemptAt": "2026-12-26T03:40:26.469Z",
+  "instagramCffiAttemptAt": "2026-12-26T10:37:47.116Z",
   "instagramCffiRouteHealth": {
-    "attemptedAt": "2026-12-26T03:40:26.469Z",
+    "attemptedAt": "2026-12-26T10:37:47.116Z",
     "route": "CURL_CFFI_WEB_PROFILE_INFO",
     "authenticated": false,
     "targets": 68,
@@ -7940,9 +7940,9 @@
       "@sakina_yamauchi: HTTP Error 404: "
     ]
   },
-  "instagramMirrorAttemptAt": "2026-12-26T03:42:37.205Z",
+  "instagramMirrorAttemptAt": "2026-12-26T10:39:55.498Z",
   "instagramMirrorRouteHealth": {
-    "attemptedAt": "2026-12-26T03:42:37.205Z",
+    "attemptedAt": "2026-12-26T10:39:55.498Z",
     "routes": {
       "INSTAGRAM_WOOMY_PUBLIC_MIRROR": {
         "attempts": 2,
@@ -7958,5 +7958,5 @@
       }
     }
   },
-  "imputedAt": "2026-12-26T03:42:55.853Z"
+  "imputedAt": "2026-12-26T10:40:14.910Z"
 }
