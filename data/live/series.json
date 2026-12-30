@@ -12623,5 +12623,106 @@
         "expectedAccounts": 25
       }
     }
+  },
+  {
+    "date": "2026-12-31",
+    "collectedAt": "2026-12-30T17:39:02.774Z",
+    "groups": {
+      "candy-tune": {
+        "name": "CANDY TUNE",
+        "official": 1560559,
+        "members": 4582477,
+        "ecosystem": 6143036,
+        "platforms": {
+          "X": 1142891,
+          "Instagram": 2330000,
+          "TikTok": 1921745,
+          "YouTube": 748400
+        },
+        "youtubeViews": 619079216,
+        "youtubeViewAccounts": 2,
+        "tiktokLikes": 76454292,
+        "tiktokLikeAccounts": 7,
+        "observedAccounts": 9,
+        "imputedAccounts": 17,
+        "expectedAccounts": 26
+      },
+      "cutie-street": {
+        "name": "CUTIE STREET",
+        "official": 3066238,
+        "members": 8673520,
+        "ecosystem": 11739758,
+        "platforms": {
+          "X": 1681605,
+          "Instagram": 4252000,
+          "TikTok": 4812153,
+          "YouTube": 994000
+        },
+        "youtubeViews": 2241836723,
+        "youtubeViewAccounts": 1,
+        "tiktokLikes": 333726548,
+        "tiktokLikeAccounts": 9,
+        "observedAccounts": 12,
+        "imputedAccounts": 16,
+        "expectedAccounts": 28
+      },
+      "fruits-zipper": {
+        "name": "FRUITS ZIPPER",
+        "official": 3286989,
+        "members": 8788877,
+        "ecosystem": 12075866,
+        "platforms": {
+          "X": 2357444,
+          "Instagram": 4421000,
+          "TikTok": 3946422,
+          "YouTube": 1351000
+        },
+        "youtubeViews": 1629619259,
+        "youtubeViewAccounts": 4,
+        "tiktokLikes": 199975984,
+        "tiktokLikeAccounts": 8,
+        "observedAccounts": 12,
+        "imputedAccounts": 16,
+        "expectedAccounts": 28
+      },
+      "more-star": {
+        "name": "MORE STAR",
+        "official": 268140,
+        "members": 750509,
+        "ecosystem": 1018649,
+        "platforms": {
+          "X": 192859,
+          "Instagram": 319000,
+          "TikTok": 425090,
+          "YouTube": 81700
+        },
+        "youtubeViews": 18869121,
+        "youtubeViewAccounts": 1,
+        "tiktokLikes": 20928064,
+        "tiktokLikeAccounts": 8,
+        "observedAccounts": 11,
+        "imputedAccounts": 14,
+        "expectedAccounts": 25
+      },
+      "sweet-steady": {
+        "name": "SWEET STEADY",
+        "official": 813660,
+        "members": 2734410,
+        "ecosystem": 3548070,
+        "platforms": {
+          "X": 504339,
+          "Instagram": 1355000,
+          "TikTok": 1265731,
+          "YouTube": 423000
+        },
+        "youtubeViews": 202681306,
+        "youtubeViewAccounts": 1,
+        "tiktokLikes": 40583213,
+        "tiktokLikeAccounts": 8,
+        "observedAccounts": 10,
+        "imputedAccounts": 15,
+        "expectedAccounts": 25
+      }
+    }
   }
 ]
