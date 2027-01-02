@@ -668,14 +668,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2026-09-14",
       "imputedFromCapturedAt": "2026-09-13T17:12:53.079Z",
-      "imputedAt": "2027-01-01T21:04:38.127Z",
+      "imputedAt": "2027-01-02T01:52:58.162Z",
       "imputedSourceType": "PULSE_PUBLIC_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2027-01-01T22:04:38.127Z"
+      "nextRetryAt": "2027-01-02T02:52:58.162Z"
     },
     {
       "entitySlug": "shizuka-miyano",
@@ -3289,7 +3289,7 @@
       "handle": "_yuikachamu_",
       "platformId": null,
       "profileUrl": "https://www.instagram.com/_yuikachamu_/",
-      "capturedAt": "2027-01-01T21:03:52.204Z",
+      "capturedAt": "2027-01-02T01:52:57.584Z",
       "sourceType": "PULSE_PUBLIC_PROFILE",
       "followers": null,
       "following": null,
@@ -3311,7 +3311,7 @@
       "handle": "_yuikachamu_",
       "platformId": null,
       "profileUrl": "https://www.tiktok.com/@_yuikachamu_",
-      "capturedAt": "2027-01-01T21:03:52.204Z",
+      "capturedAt": "2027-01-02T01:52:57.584Z",
       "sourceType": "PULSE_PUBLIC_PROFILE",
       "followers": null,
       "following": null,
@@ -4839,14 +4839,14 @@
       "imputationMethod": "LAST_OBSERVED_VALUE",
       "imputedFromDate": "2027-01-01",
       "imputedFromCapturedAt": "2027-01-01T05:10:17.678Z",
-      "imputedAt": "2027-01-01T21:04:38.127Z",
+      "imputedAt": "2027-01-02T01:52:58.162Z",
       "imputedSourceType": "X_FXTWITTER_V2_PROFILE",
       "acquisitionError": {
         "error": "batch_failed",
         "detail": "Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
       },
       "retryBackoffMinutes": 60,
-      "nextRetryAt": "2027-01-01T22:04:38.127Z"
+      "nextRetryAt": "2027-01-02T02:52:58.162Z"
     },
     {
       "entitySlug": "mao-kuroda",
@@ -7123,8 +7123,8 @@
     "yuika-shimasaki:INSTAGRAM:_yuikachamu_: Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}",
     "yuika-shimasaki:TIKTOK:_yuikachamu_: Pulse HTTP 401: {\"error\":\"private\",\"message\":\"Pulse is a private service.\"}"
   ],
-  "lastAttemptAt": "2027-01-01T21:03:52.204Z",
-  "retryAttempts": 1,
+  "lastAttemptAt": "2027-01-02T01:52:57.584Z",
+  "retryAttempts": 3,
   "observedComplete": false,
   "observedSuccessful": 141,
   "imputed": 69,
@@ -7137,21 +7137,21 @@
       "mao_KLS0519: FxTwitter HTTP 404 code=404: User not found"
     ]
   },
-  "lastFallbackAt": "2027-01-01T21:02:07.166Z",
+  "lastFallbackAt": "2027-01-02T01:52:11.129Z",
   "fallbackRouteHealth": {
-    "attemptedAt": "2027-01-01T21:02:07.166Z",
+    "attemptedAt": "2027-01-02T01:52:11.129Z",
     "routes": {
-      "INSTAGRAM_ANONYMOUS_MULTIHOST": {
+      "TIKTOK_PUBLIC_HYDRATION": {
         "attempts": 2,
         "success": 0,
         "failed": 2,
-        "lastError": "i.instagram.com web_profile_info HTTP 429:  | www.instagram.com web_profile_info HTTP 429:  | Instagram feed-by-username HTTP 403: {\"message\":\"We're sorry, but something went wrong. Please try again.\",\"status_code\":\"403\",\"status\":\"fail\"}"
-      },
-      "TIKTOK_PUBLIC_HYDRATION": {
-        "attempts": 67,
-        "success": 65,
-        "failed": 2,
         "lastError": "TikTok userInfo/statsV2 followerCount missing"
+      },
+      "INSTAGRAM_ANONYMOUS_MULTIHOST": {
+        "attempts": 1,
+        "success": 0,
+        "failed": 1,
+        "lastError": "i.instagram.com web_profile_info HTTP 429:  | www.instagram.com web_profile_info HTTP 429:  | Instagram feed-by-username HTTP 403: {\"message\":\"We're sorry, but something went wrong. Please try again.\",\"status_code\":\"403\",\"status\":\"fail\"}"
       },
       "X_PUBLIC_SYNDICATION": {
         "attempts": 1,
@@ -7200,5 +7200,5 @@
       }
     }
   },
-  "imputedAt": "2027-01-01T21:04:38.127Z"
+  "imputedAt": "2027-01-02T01:52:58.162Z"
 }
